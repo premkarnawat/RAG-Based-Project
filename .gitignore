@@ -1,3 +1,18 @@
 __pycache__/
 *.pyc
 chroma_db/
+
+# Documents
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.csv
+
+# Environment
+.env
+venv/
+env/
